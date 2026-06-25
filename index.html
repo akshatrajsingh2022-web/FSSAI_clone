@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>FoodSafe India — FSSAI Complaint Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ======== TOAST ======== -->
+<div class="toast" id="toast"></div>
+
+<!-- ======== NAVBAR ======== -->
+<nav class="navbar">
+  <div class="container">
+    <div class="brand" onclick="navigate('home')">
+      <div class="brand-icon">FS</div>
+      <div>
+        <div class="brand-name">FoodSafe India</div>
+        <span class="brand-sub">Powered by FSSAI Initiative</span>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a onclick="navigate('home')" data-page="home">Home</a></li>
+      <li><a onclick="navigate('report')" data-page="report">Report</a></li>
+      <li><a onclick="navigate('track')" data-page="track">Track</a></li>
+      <li><a onclick="navigate('tips')" data-page="tips">Safety Tips</a></li>
+      <li><a onclick="navigate('dashboard')" data-page="dashboard">Dashboard</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-btn" id="themeBtn" title="Toggle dark mode">🌙</button>
+      <button class="btn btn-primary btn-sm" onclick="navigate('report')">+ Report</button>
+      <button class="ham" id="hamBtn"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mob-menu" id="mobMenu">
+    <a onclick="navigate('home');closeMob()">🏠 Home</a>
+    <a onclick="navigate('report');closeMob()">📋 Report</a>
+    <a onclick="navigate('track');closeMob()">🔍 Track</a>
+    <a onclick="navigate('tips');closeMob()">💡 Safety Tips</a>
+    <a onclick="navigate('dashboard');closeMob()">📊 Dashboard</a>
+  </div>
+</nav>
+
+<!-- ======== MAIN ======== -->
+<main id="main"></main>
+
+<!-- ======== FOOTER ======== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:.5rem;margin-bottom:.6rem">
+          <div style="width:30px;height:30px;background:#fff;border-radius:7px;display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--green);font-size:.9rem">FS</div>
+          <div class="footer-brand-name">FoodSafe India</div>
+        </div>
+        <p style="font-size:.82rem;opacity:.72;line-height:1.7">A citizen initiative supporting FSSAI's mission to ensure safe and nutritious food for every Indian.</p>
+        <p style="font-size:.73rem;opacity:.45;margin-top:.6rem">Academic / portfolio project.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a onclick="navigate('home')">→ Home</a>
+        <a onclick="navigate('report')">→ Report a Complaint</a>
+        <a onclick="navigate('track')">→ Track Complaint</a>
+        <a onclick="navigate('tips')">→ Safety Tips</a>
+        <a onclick="navigate('dashboard')">→ Dashboard</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="https://fssai.gov.in" target="_blank">↗ FSSAI Official</a>
+        <a href="https://foscos.fssai.gov.in" target="_blank">↗ FoSCoS Portal</a>
+        <a href="https://fssai.gov.in/consumer" target="_blank">↗ Consumer Corner</a>
+        <a href="https://fssai.gov.in/about-fssai" target="_blank">↗ About FSSAI</a>
+      </div>
+      <div class="footer-col">
+        <h4>Emergency Contacts</h4>
+        <p style="font-size:.82rem;opacity:.72;margin-bottom:.4rem">🚨 FSSAI Helpline</p>
+        <p style="font-size:1.05rem;color:#fff;font-weight:700;margin-bottom:.85rem">1800-112-100</p>
+        <p style="font-size:.82rem;opacity:.72;margin-bottom:.3rem">📧 complaint@fssai.gov.in</p>
+        <p style="font-size:.82rem;opacity:.72">🌐 fssai.gov.in</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FoodSafe India — Built by Akshat Raj Singh, NSUT Delhi · Portfolio Project</span>
+      <div style="display:flex;gap:1.1rem"><span>Privacy Policy</span><span>Terms of Use</span><span>Accessibility</span></div>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
